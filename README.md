@@ -2,7 +2,7 @@
 
 Model 3D meja Gold Packing Station ukuran 1800 x 800 mm.
 
-Halaman: https://haikalfaruq.github.io/atgm-gold-packing-station/
+Halaman: https://anggorosamsan.github.io/atgm-gold-packing-station/
 
 ## Mengubah model
 
